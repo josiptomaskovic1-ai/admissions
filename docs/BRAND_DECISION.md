@@ -6,7 +6,7 @@ Status: selected for the private preview; used by the supplied Calendly, email a
 ## Selected identity
 
 - **Name:** Adria Admissions
-- **Category descriptor:** Study abroad advisory
+- **Category descriptor:** Study abroad advisory (localised in every language version)
 - **Primary line:** Study abroad. Apply with a clear plan.
 - **Brand mark:** the supplied white “A” on deep navy, redrawn as a responsive vector for the website
 

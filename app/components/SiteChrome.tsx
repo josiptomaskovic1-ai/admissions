@@ -5,11 +5,20 @@ import { brandName, instagramLink, intakeFormLinks, linkedInLink } from '../site
 
 type PageKind = 'home' | 'contact' | 'privacy' | 'service-information';
 
+const brandDescriptor: Record<Locale, string> = {
+  hr: 'Savjetovanje za studij u Europi',
+  bs: 'Savjetovanje za studij u Evropi',
+  sr: 'Savetovanje za studije u Evropi',
+  en: 'Study abroad advisory',
+  de: 'Beratung fürs Studium in Europa',
+  fr: 'Conseil pour étudier en Europe',
+};
+
 function Brand({ locale, footer = false }: { locale: Locale; footer?: boolean }) {
   return (
     <a className={footer ? 'brand footer-brand' : 'brand'} href={`/${locale}`} aria-label={brandName}>
       <span className="brand-mark" aria-hidden="true" />
-      <span className="brand-type"><strong>Adria Admissions</strong><small>Study abroad advisory</small></span>
+      <span className="brand-type"><strong>Adria Admissions</strong><small>{brandDescriptor[locale]}</small></span>
     </a>
   );
 }

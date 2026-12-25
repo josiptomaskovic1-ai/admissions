@@ -49,8 +49,10 @@ type HomeContent = {
     badge: string;
     documentTitle: string;
     documentMeta: string;
-    rows: Array<[string, string, string]>;
+    rows: Array<[string, string, string, string]>;
     timeline: string[];
+    decisionLabel: string;
+    decision: string;
     note: string;
   };
   offers: {
@@ -199,17 +201,20 @@ export const homeContent: Record<Locale, HomeContent> = {
         [
           "Program A",
           "Odlično odgovara profilu",
-          "Srednji rizik"
+          "Srednji rizik",
+          "13.200 € godišnje · rok 15. januar"
         ],
         [
           "Program B",
           "Uklapa se u budžet",
-          "Niži rizik"
+          "Niži rizik",
+          "8.900 € godišnje · rok 31. mart"
         ],
         [
           "Program C",
           "Zahtjevna stipendija",
-          "Viši rizik"
+          "Viši rizik",
+          "21.500 € godišnje bez stipendije · rok 10. januar"
         ]
       ],
       "timeline": [
@@ -218,7 +223,9 @@ export const homeContent: Record<Locale, HomeContent> = {
         "Mogućnosti finansiranja",
         "Razlog i prioritet prijave"
       ],
-      "note": "Primjer ne sadrži podatke stvarnog kandidata, stvarne rezultate niti obećanje ishoda."
+      "decisionLabel": "Preporuka",
+      "decision": "Prvo prijavite Program A, a Program B zadržite kao sigurniju opciju. Program C ima smisla samo uz stipendiju jer bez nje prelazi budžet od 14.000 € godišnje.",
+      "note": "Primjer je izmišljen: programi, iznosi i rokovi nisu stvarni. Ne sadrži podatke stvarnog kandidata ni obećanje ishoda."
     },
     "offers": {
       "title": "Platite samo onoliko podrške koliko vam treba.",
@@ -304,6 +311,7 @@ export const homeContent: Record<Locale, HomeContent> = {
           "includes": [
             "izbor programa i do 3 standardne prijave",
             "dvije runde komentara po glavnom dokumentu",
+            "praćenje rokova za sve prijave",
             "podršku do 4 mjeseca"
           ],
           "limits": [
@@ -363,7 +371,7 @@ export const homeContent: Record<Locale, HomeContent> = {
     },
     "value": {
       "title": "Iskustvo koje stoji iza procesa.",
-      "body": "Naš savjetodavni tim poznaje evropske akademske sisteme, međunarodne prijave i stipendijske procese. To iskustvo pretvaramo u dosljedan način rada — bez tvrdnji o formalnim partnerstvima.",
+      "body": "Naš savjetodavni tim poznaje evropske akademske sisteme, međunarodne prijave i stipendijske procese. To iskustvo pretvaramo u dosljedan način rada.",
       "points": [
         [
           "Stipendijski procesi",
@@ -381,7 +389,7 @@ export const homeContent: Record<Locale, HomeContent> = {
     },
     "trust": {
       "title": "Povjerenje gradimo sistemom, ne velikim obećanjima.",
-      "body": "Povjerenje gradimo jasnim obimom, provjerljivim radom i pisanom potvrdom onoga što dobijate.",
+      "body": "Imena savjetnika ne objavljujemo. Zato nas procijenite po onome što možete provjeriti: pisanom obimu, jasnoj cijeni i načinu rada.",
       "items": [
         [
           "Jasan pisani obim",
@@ -392,8 +400,8 @@ export const homeContent: Record<Locale, HomeContent> = {
           "Svaki rezultat provjeravamo prema zahtjevima programa, rokovima, dosljednosti i autentičnosti."
         ],
         [
-          "Privatnost po dizajnu",
-          "Stranica ne koristi marketinške ni analitičke kolačiće; Calendly je vanjska usluga."
+          "Privatnost od početka",
+          "Stranica ne koristi marketinške ni analitičke kolačiće; Google Forms i Calendly su vanjske usluge."
         ],
         [
           "Etički rad",
@@ -542,17 +550,20 @@ export const homeContent: Record<Locale, HomeContent> = {
         [
           "Program A",
           "Odlično odgovara profilu",
-          "Srednji rizik"
+          "Srednji rizik",
+          "13.200 € godišnje · rok 15. januar"
         ],
         [
           "Program B",
           "Uklapa se u budžet",
-          "Niži rizik"
+          "Niži rizik",
+          "8.900 € godišnje · rok 31. mart"
         ],
         [
           "Program C",
           "Zahtevna stipendija",
-          "Viši rizik"
+          "Viši rizik",
+          "21.500 € godišnje bez stipendije · rok 10. januar"
         ]
       ],
       "timeline": [
@@ -561,7 +572,9 @@ export const homeContent: Record<Locale, HomeContent> = {
         "Mogućnosti finansiranja",
         "Razlog i prioritet prijave"
       ],
-      "note": "Primer ne sadrži podatke stvarnog kandidata, stvarne rezultate niti obećanje ishoda."
+      "decisionLabel": "Preporuka",
+      "decision": "Prvo prijavite Program A, a Program B zadržite kao sigurniju opciju. Program C ima smisla samo uz stipendiju jer bez nje prelazi budžet od 14.000 € godišnje.",
+      "note": "Primer je izmišljen: programi, iznosi i rokovi nisu stvarni. Ne sadrži podatke stvarnog kandidata ni obećanje ishoda."
     },
     "offers": {
       "title": "Platite samo onoliko podrške koliko vam treba.",
@@ -647,6 +660,7 @@ export const homeContent: Record<Locale, HomeContent> = {
           "includes": [
             "izbor programa i do 3 standardne prijave",
             "dve runde komentara po glavnom dokumentu",
+            "praćenje rokova za sve prijave",
             "podršku do 4 meseca"
           ],
           "limits": [
@@ -706,7 +720,7 @@ export const homeContent: Record<Locale, HomeContent> = {
     },
     "value": {
       "title": "Iskustvo koje stoji iza procesa.",
-      "body": "Naš savetodavni tim poznaje evropske akademske sisteme, međunarodne prijave i stipendijske procese. To iskustvo pretvaramo u dosledan način rada — bez tvrdnji o formalnim partnerstvima.",
+      "body": "Naš savetodavni tim poznaje evropske akademske sisteme, međunarodne prijave i stipendijske procese. To iskustvo pretvaramo u dosledan način rada.",
       "points": [
         [
           "Stipendijski procesi",
@@ -724,7 +738,7 @@ export const homeContent: Record<Locale, HomeContent> = {
     },
     "trust": {
       "title": "Poverenje gradimo sistemom, ne velikim obećanjima.",
-      "body": "Poverenje gradimo jasnim obimom, proverljivim radom i pisanom potvrdom onoga što dobijate.",
+      "body": "Imena savetnika ne objavljujemo. Zato nas procenite po onome što možete da proverite: pisanom obimu, jasnoj ceni i načinu rada.",
       "items": [
         [
           "Jasan pisani obim",
@@ -735,8 +749,8 @@ export const homeContent: Record<Locale, HomeContent> = {
           "Svaki rezultat proveravamo prema zahtevima programa, rokovima, doslednosti i autentičnosti."
         ],
         [
-          "Privatnost po dizajnu",
-          "Stranica ne koristi marketinške ni analitičke kolačiće; Calendly je spoljna usluga."
+          "Privatnost od početka",
+          "Stranica ne koristi marketinške ni analitičke kolačiće; Google Forms i Calendly su spoljne usluge."
         ],
         [
           "Etički rad",
@@ -885,17 +899,20 @@ export const homeContent: Record<Locale, HomeContent> = {
         [
           "Program A",
           "Odlično odgovara profilu",
-          "Srednji rizik"
+          "Srednji rizik",
+          "13.200 € godišnje · rok 15. siječnja"
         ],
         [
           "Program B",
           "Uklapa se u proračun",
-          "Niži rizik"
+          "Niži rizik",
+          "8.900 € godišnje · rok 31. ožujka"
         ],
         [
           "Program C",
           "Zahtjevna stipendija",
-          "Viši rizik"
+          "Viši rizik",
+          "21.500 € godišnje bez stipendije · rok 10. siječnja"
         ]
       ],
       "timeline": [
@@ -904,7 +921,9 @@ export const homeContent: Record<Locale, HomeContent> = {
         "Mogućnosti financiranja",
         "Razlog i prioritet prijave"
       ],
-      "note": "Primjer ne sadrži podatke stvarnog kandidata, stvarne rezultate niti obećanje ishoda."
+      "decisionLabel": "Preporuka",
+      "decision": "Najprije prijavite Program A, a Program B zadržite kao sigurniju opciju. Program C ima smisla samo uz stipendiju jer bez nje prelazi proračun od 14.000 € godišnje.",
+      "note": "Primjer je izmišljen: programi, iznosi i rokovi nisu stvarni. Ne sadrži podatke stvarnog kandidata ni obećanje ishoda."
     },
     "offers": {
       "title": "Platite samo onoliko podrške koliko vam treba.",
@@ -990,6 +1009,7 @@ export const homeContent: Record<Locale, HomeContent> = {
           "includes": [
             "izbor programa i do 3 standardne prijave",
             "dva kruga komentara po glavnom dokumentu",
+            "praćenje rokova za sve prijave",
             "podršku do 4 mjeseca"
           ],
           "limits": [
@@ -1049,7 +1069,7 @@ export const homeContent: Record<Locale, HomeContent> = {
     },
     "value": {
       "title": "Iskustvo koje stoji iza procesa.",
-      "body": "Naš savjetodavni tim poznaje europske akademske sustave, međunarodne prijave i stipendijske postupke. To iskustvo pretvaramo u dosljedan način rada — bez tvrdnji o formalnim partnerstvima.",
+      "body": "Naš savjetodavni tim poznaje europske akademske sustave, međunarodne prijave i stipendijske postupke. To iskustvo pretvaramo u dosljedan način rada.",
       "points": [
         [
           "Stipendijski postupci",
@@ -1067,7 +1087,7 @@ export const homeContent: Record<Locale, HomeContent> = {
     },
     "trust": {
       "title": "Povjerenje gradimo sustavom, ne velikim obećanjima.",
-      "body": "Povjerenje gradimo jasnim opsegom, provjerljivim radom i pisanom potvrdom onoga što dobivate.",
+      "body": "Imena savjetnika ne objavljujemo. Zato nas procijenite po onome što možete provjeriti: pisanom opsegu, jasnoj cijeni i načinu rada.",
       "items": [
         [
           "Jasan pisani opseg",
@@ -1078,8 +1098,8 @@ export const homeContent: Record<Locale, HomeContent> = {
           "Svaki rezultat provjeravamo prema uvjetima programa, rokovima, dosljednosti i autentičnosti."
         ],
         [
-          "Privatnost po dizajnu",
-          "Stranica ne koristi marketinške ni analitičke kolačiće; Calendly je vanjska usluga."
+          "Privatnost od početka",
+          "Stranica ne koristi marketinške ni analitičke kolačiće; Google Forms i Calendly vanjske su usluge."
         ],
         [
           "Etički rad",
@@ -1228,17 +1248,20 @@ export const homeContent: Record<Locale, HomeContent> = {
         [
           "Programme A",
           "Strong profile match",
-          "Medium risk"
+          "Medium risk",
+          "€13,200 a year · deadline 15 January"
         ],
         [
           "Programme B",
           "Fits the budget",
-          "Lower risk"
+          "Lower risk",
+          "€8,900 a year · deadline 31 March"
         ],
         [
           "Programme C",
           "Competitive scholarship",
-          "Higher risk"
+          "Higher risk",
+          "€21,500 a year without a scholarship · deadline 10 January"
         ]
       ],
       "timeline": [
@@ -1247,7 +1270,9 @@ export const homeContent: Record<Locale, HomeContent> = {
         "Funding opportunities",
         "Reason and application priority"
       ],
-      "note": "This sample contains no real applicant data, outcomes or promise of admission."
+      "decisionLabel": "Recommendation",
+      "decision": "Apply to Programme A first and keep Programme B as the safer option. Programme C only makes sense with a scholarship, because without one it exceeds the budget of €14,000 a year.",
+      "note": "This sample is invented: the programmes, amounts and deadlines are not real. It contains no real applicant data or promise of an outcome."
     },
     "offers": {
       "title": "Pay only for the support you need.",
@@ -1333,6 +1358,7 @@ export const homeContent: Record<Locale, HomeContent> = {
           "includes": [
             "programme selection and up to 3 standard applications",
             "two feedback rounds per main document",
+            "deadline tracking for every application",
             "support for up to 4 months"
           ],
           "limits": [
@@ -1392,7 +1418,7 @@ export const homeContent: Record<Locale, HomeContent> = {
     },
     "value": {
       "title": "Experience that informs our process.",
-      "body": "Our advisory team understands European academic systems, international applications and scholarship processes. We turn that experience into a consistent way of working — without implying formal partnerships.",
+      "body": "Our advisory team understands European academic systems, international applications and scholarship processes. We turn that experience into a consistent way of working.",
       "points": [
         [
           "Scholarship processes",
@@ -1410,7 +1436,7 @@ export const homeContent: Record<Locale, HomeContent> = {
     },
     "trust": {
       "title": "Trust built on a clear process, not big promises.",
-      "body": "We earn trust through clear scope, verifiable work and written confirmation of what you receive.",
+      "body": "We do not publish our advisers’ names. Judge us instead by what you can check: written scope, clear prices and the way we work.",
       "items": [
         [
           "Written scope",
@@ -1422,7 +1448,7 @@ export const homeContent: Record<Locale, HomeContent> = {
         ],
         [
           "Privacy by design",
-          "The site uses no analytics or marketing cookies; Calendly is an external service."
+          "The site uses no analytics or marketing cookies; Google Forms and Calendly are external services."
         ],
         [
           "Ethical support",
@@ -1571,17 +1597,20 @@ export const homeContent: Record<Locale, HomeContent> = {
         [
           "Programm A",
           "Sehr gute Profilpassung",
-          "Mittleres Risiko"
+          "Mittleres Risiko",
+          "13.200 € pro Jahr · Frist 15. Januar"
         ],
         [
           "Programm B",
           "Passt zum Budget",
-          "Niedrigeres Risiko"
+          "Niedrigeres Risiko",
+          "8.900 € pro Jahr · Frist 31. März"
         ],
         [
           "Programm C",
           "Anspruchsvolles Stipendium",
-          "Höheres Risiko"
+          "Höheres Risiko",
+          "21.500 € pro Jahr ohne Stipendium · Frist 10. Januar"
         ]
       ],
       "timeline": [
@@ -1590,7 +1619,9 @@ export const homeContent: Record<Locale, HomeContent> = {
         "Finanzierungsoptionen",
         "Begründung und Priorität"
       ],
-      "note": "Das Beispiel enthält keine echten Bewerberdaten, Ergebnisse oder Zulassungsversprechen."
+      "decisionLabel": "Empfehlung",
+      "decision": "Bewerben Sie sich zuerst für Programm A und behalten Sie Programm B als sicherere Option. Programm C lohnt sich nur mit Stipendium, da es sonst das Budget von 14.000 € pro Jahr übersteigt.",
+      "note": "Das Beispiel ist erfunden: Programme, Beträge und Fristen sind nicht real. Es enthält keine echten Bewerberdaten und kein Ergebnisversprechen."
     },
     "offers": {
       "title": "Bezahlen Sie nur für die Unterstützung, die Sie brauchen.",
@@ -1676,6 +1707,7 @@ export const homeContent: Record<Locale, HomeContent> = {
           "includes": [
             "Programmauswahl und bis zu 3 Standardbewerbungen",
             "zwei Feedbackrunden je Kerndokument",
+            "Fristenüberwachung für alle Bewerbungen",
             "bis zu 4 Monate Unterstützung"
           ],
           "limits": [
@@ -1735,7 +1767,7 @@ export const homeContent: Record<Locale, HomeContent> = {
     },
     "value": {
       "title": "Erfahrung, die in unsere Beratung einfließt.",
-      "body": "Unser Beratungsteam kennt europäische Hochschulsysteme, internationale Bewerbungen und Stipendienverfahren. Daraus entsteht ein einheitlicher Arbeitsstandard — ohne den Eindruck formeller Partnerschaften.",
+      "body": "Unser Beratungsteam kennt europäische Hochschulsysteme, internationale Bewerbungen und Stipendienverfahren. Daraus entsteht ein einheitlicher Arbeitsstandard.",
       "points": [
         [
           "Stipendienverfahren",
@@ -1753,7 +1785,7 @@ export const homeContent: Record<Locale, HomeContent> = {
     },
     "trust": {
       "title": "Vertrauen durch einen klaren Prozess statt großer Versprechen.",
-      "body": "Vertrauen entsteht durch klaren Umfang, nachvollziehbare Arbeit und eine schriftliche Leistungsbestätigung.",
+      "body": "Die Namen unserer Beratenden veröffentlichen wir nicht. Beurteilen Sie uns nach dem, was Sie prüfen können: schriftlicher Umfang, klare Preise und unsere Arbeitsweise.",
       "items": [
         [
           "Schriftlicher Umfang",
@@ -1765,7 +1797,7 @@ export const homeContent: Record<Locale, HomeContent> = {
         ],
         [
           "Datenschutz mitgedacht",
-          "Die Website nutzt keine Analyse- oder Marketing-Cookies; Calendly ist ein externer Dienst."
+          "Die Website nutzt keine Analyse- oder Marketing-Cookies; Google Forms und Calendly sind externe Dienste."
         ],
         [
           "Ethische Begleitung",
@@ -1914,17 +1946,20 @@ export const homeContent: Record<Locale, HomeContent> = {
         [
           "Programme A",
           "Très bonne adéquation au profil",
-          "Risque moyen"
+          "Risque moyen",
+          "13 200 € par an · échéance 15 janvier"
         ],
         [
           "Programme B",
           "Respecte le budget",
-          "Risque plus faible"
+          "Risque plus faible",
+          "8 900 € par an · échéance 31 mars"
         ],
         [
           "Programme C",
           "Bourse très sélective",
-          "Risque plus élevé"
+          "Risque plus élevé",
+          "21 500 € par an sans bourse · échéance 10 janvier"
         ]
       ],
       "timeline": [
@@ -1933,7 +1968,9 @@ export const homeContent: Record<Locale, HomeContent> = {
         "Possibilités de financement",
         "Justification et priorité"
       ],
-      "note": "Cet exemple ne contient aucune donnée réelle, aucun résultat et aucune promesse d’admission."
+      "decisionLabel": "Recommandation",
+      "decision": "Candidatez d’abord au Programme A et gardez le Programme B comme option plus sûre. Le Programme C n’a de sens qu’avec une bourse : sans elle, il dépasse le budget de 14 000 € par an.",
+      "note": "Cet exemple est fictif : les programmes, montants et échéances ne sont pas réels. Il ne contient aucune donnée de candidat réel ni promesse de résultat."
     },
     "offers": {
       "title": "Payez uniquement pour l’accompagnement dont vous avez besoin.",
@@ -2019,6 +2056,7 @@ export const homeContent: Record<Locale, HomeContent> = {
           "includes": [
             "sélection et jusqu’à 3 candidatures standards",
             "deux cycles de retours par document principal",
+            "suivi des échéances pour toutes les candidatures",
             "jusqu’à 4 mois de suivi"
           ],
           "limits": [
@@ -2078,7 +2116,7 @@ export const homeContent: Record<Locale, HomeContent> = {
     },
     "value": {
       "title": "L’expérience qui guide notre méthode.",
-      "body": "Notre équipe maîtrise les systèmes universitaires européens, les candidatures internationales et les procédures de bourse. Cette expérience devient une méthode cohérente — sans suggérer de partenariat officiel.",
+      "body": "Notre équipe maîtrise les systèmes universitaires européens, les candidatures internationales et les procédures de bourse. Cette expérience devient une méthode cohérente.",
       "points": [
         [
           "Procédures de bourse",
@@ -2096,7 +2134,7 @@ export const homeContent: Record<Locale, HomeContent> = {
     },
     "trust": {
       "title": "La confiance repose sur une méthode, pas sur de grandes promesses.",
-      "body": "Nous construisons la confiance par un périmètre clair, un travail vérifiable et une confirmation écrite de ce que vous recevez.",
+      "body": "Nous ne publions pas les noms de nos conseillers. Jugez-nous sur ce que vous pouvez vérifier : un périmètre écrit, des prix clairs et notre façon de travailler.",
       "items": [
         [
           "Périmètre écrit",
@@ -2108,7 +2146,7 @@ export const homeContent: Record<Locale, HomeContent> = {
         ],
         [
           "Confidentialité dès la conception",
-          "Le site n’utilise aucun cookie analytique ou marketing ; Calendly est un service externe."
+          "Le site n’utilise aucun cookie analytique ou marketing ; Google Forms et Calendly sont des services externes."
         ],
         [
           "Accompagnement éthique",

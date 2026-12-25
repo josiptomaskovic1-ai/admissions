@@ -151,6 +151,8 @@ for (const locale of locales) {
       assert((methodMarkup.match(/<li/g) ?? []).length === 3, `${path} must expose exactly three process steps`);
       assert((text.match(/class="faq-list"[\s\S]*?<\/div>/)?.[0].match(/<details/g) ?? []).length === 6, `${path} must expose exactly six focused FAQs`);
       assert((text.match(/role="columnheader"/g) ?? []).length === 3, `${path} must label all three columns in the sample comparison`);
+      assert(text.includes('class="trust-section"'), `${path} is missing the trust section`);
+      assert(text.includes('class="sample-decision"'), `${path} is missing the sample recommendation`);
       assert(!/Obvezno prije rezervacije|Obavezno prije rezervacije|Obavezno pre rezervacije|Required before booking|Vor der Buchung erforderlich|Obligatoire avant la réservation/iu.test(text), `${path} still uses coercive intake wording`);
       assert(!/\[(?:unesite|insert|placeholder|statistic|testimonial)/iu.test(text), `${path} contains public placeholder content`);
       for (const expected of homepageExpectations[locale]) {

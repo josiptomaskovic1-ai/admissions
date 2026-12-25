@@ -155,8 +155,9 @@ export function HomePage({ locale }: { locale: Locale }) {
               <div className="sr-only sample-table-head" role="row">
                 {sampleColumnLabels[locale].map((label) => <span role="columnheader" key={label}>{label}</span>)}
               </div>
-              {t.sample.rows.map(([programme, fit, risk]) => <div role="row" key={programme}><strong role="cell">{programme}</strong><span role="cell">{fit}</span><span role="cell">{risk}</span></div>)}
+              {t.sample.rows.map(([programme, fit, risk, detail]) => <div role="row" key={programme}><strong role="cell">{programme}</strong><span role="cell">{fit}<small>{detail}</small></span><span role="cell">{risk}</span></div>)}
             </div>
+            <p className="sample-decision"><strong>{t.sample.decisionLabel}</strong> {t.sample.decision}</p>
             <ul className="sample-checks">{t.sample.timeline.map((item) => <li key={item}>{item}</li>)}</ul>
             <p className="sample-note">{t.sample.note}</p>
           </article>
@@ -189,6 +190,14 @@ export function HomePage({ locale }: { locale: Locale }) {
               <div className="addon-table"><h3>{t.pricing.addonsTitle}</h3><dl>{t.pricing.addons.map(([name, scope, price]) => <div key={name}><dt><strong>{name}</strong><small>{scope}</small></dt><dd>{price}</dd></div>)}</dl></div>
               <div className="instalment-note"><h3>{t.pricing.instalmentsTitle}</h3><ul>{t.pricing.instalments.map((item) => <li key={item}>{item}</li>)}</ul></div>
             </div>
+          </div>
+        </section>
+
+        <section className="trust-section" id="trust">
+          <div className="section-shell trust-layout">
+            <div><h2>{t.trust.title}</h2><p>{t.trust.body}</p></div>
+            <dl>{t.trust.items.map(([title, body]) => <div key={title}><dt>{title}</dt><dd>{body}</dd></div>)}</dl>
+            <p className="trust-note">{t.trust.note}</p>
           </div>
         </section>
 
